@@ -1,0 +1,6 @@
+{
+  "name": "VOID CITY - 3D City Eating Arcade Game",
+  "description": "Control a growing black hole, consume low-poly city objects, compete against 5 AI opponents, and dominate the leaderboard in this lightweight casual 3D arcade game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
